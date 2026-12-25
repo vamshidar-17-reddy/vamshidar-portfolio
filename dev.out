@@ -1,0 +1,12 @@
+
+> vamshidar-reddy-portfolio@1.0.0 dev
+> vite
+
+
+  VITE v6.4.6  ready in 3044 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+11:23:24 am [vite] (client) hmr update /src/components/Education.jsx, /src/components/Navbar.jsx, /src/components/Projects.jsx, /src/components/Hobbies.jsx, /src/components/Skills.jsx, /src/components/Hero.jsx, /src/components/Contact.jsx
+11:23:29 am [vite] (client) hmr update /src/components/Education.jsx, /src/components/Navbar.jsx, /src/components/Projects.jsx, /src/components/Hobbies.jsx, /src/components/Skills.jsx, /src/components/Hero.jsx, /src/components/Contact.jsx
+11:23:48 am [vite] (client) hmr update /src/components/Education.jsx
