@@ -13,17 +13,6 @@ export default function Skills() {
   return (
     <section id="skills" className="section skills-section">
       <div className="container">
-        <Reveal as="div" className="section-head">
-          <span className="section-kicker">03 / Technical Skills</span>
-          <h2 className="section-title">
-            Tools I <span className="gradient-text">work with</span>
-          </h2>
-          <p className="section-sub">
-            The skills I am actively learning, practising, and building with — presented
-            honestly, with no invented percentages.
-          </p>
-        </Reveal>
-
         <div className="skills-grid">
           {SKILL_GROUPS.map((group, groupIndex) => {
             const GroupIcon = GROUP_ICONS[group.icon]

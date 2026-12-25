@@ -42,16 +42,6 @@ export default function Hobbies() {
   return (
     <section id="hobbies" className="section hobbies-section">
       <div className="container">
-        <Reveal as="div" className="section-head">
-          <span className="section-kicker">05 / Hobbies &amp; Interests</span>
-          <h2 className="section-title">
-            Beyond the <span className="gradient-text">code</span>
-          </h2>
-          <p className="section-sub">
-            The passions that keep me curious, competitive, and inspired.
-          </p>
-        </Reveal>
-
         <div className="hobbies-grid">
           {HOBBIES.map((hobby, index) => (
             <Reveal

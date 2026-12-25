@@ -6,16 +6,6 @@ export default function Projects() {
   return (
     <section id="projects" className="section projects-section">
       <div className="container">
-        <Reveal as="div" className="section-head">
-          <span className="section-kicker">04 / Major Projects</span>
-          <h2 className="section-title">
-            Projects I&apos;m <span className="gradient-text">proud of</span>
-          </h2>
-          <p className="section-sub">
-            Built from scratch and verified live — each one opens directly in a new tab.
-          </p>
-        </Reveal>
-
         <div className="projects-grid">
           {PROJECTS.map((project, index) => (
             <Reveal as="article" className="project-card glass-card" delay={index * 120} key={project.name}>

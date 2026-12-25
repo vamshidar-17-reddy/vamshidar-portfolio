@@ -1,4 +1,4 @@
-import { ArrowDownRight, ArrowUpRight, Compass, Mail, Sigma, Sparkles } from 'lucide-react'
+import { ArrowUpRight, Compass, Mail } from 'lucide-react'
 import { IDENTITY } from '../data/content'
 import Reveal from './Reveal'
 
@@ -20,7 +20,7 @@ export default function Hero() {
 
           <Reveal as="h1" className="hero-title" delay={90}>
             <span className="hero-hello">Hello, I&apos;m{' '}</span>
-            <span className="hero-name gradient-text">V Vamshidar Reddy</span>
+            <span className="hero-name gradient-text">{IDENTITY.name}</span>
           </Reveal>
 
           <Reveal as="p" className="hero-subtitle" delay={170}>
@@ -45,12 +45,6 @@ export default function Hero() {
               Contact Me
             </a>
           </Reveal>
-
-          <Reveal as="div" className="hero-interests" delay={380}>
-            <span><Sigma size={14} aria-hidden="true" /> Mathematics</span>
-            <span><Sparkles size={14} aria-hidden="true" /> Computer Science</span>
-            <span><ArrowDownRight size={14} aria-hidden="true" /> Financial Markets</span>
-          </Reveal>
         </div>
 
         <Reveal as="div" className="hero-visual" delay={200}>
@@ -60,7 +54,7 @@ export default function Hero() {
             <div className="portrait-frame">
               <img
                 src={IDENTITY.profileImage}
-                alt="V Vamshidar Reddy — profile photo placeholder"
+                alt="V Vamshidar Reddy — profile photo"
                 width="600"
                 height="720"
                 fetchPriority="high"
@@ -78,11 +72,6 @@ export default function Hero() {
           </div>
         </Reveal>
       </div>
-
-      <a className="scroll-cue" href="#about" aria-label="Scroll to About section">
-        <span>Scroll to explore</span>
-        <span className="scroll-cue-line" aria-hidden="true" />
-      </a>
     </section>
   )
 }

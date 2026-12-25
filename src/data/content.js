@@ -10,7 +10,7 @@ export const IDENTITY = {
     'First-Year B.Tech Student | Programmer | Aspiring HFT Developer | Technology Enthusiast',
   eyebrow: 'FIRST-YEAR B.TECH · KL UNIVERSITY',
   email: 'your.email@example.com', // Replace with your real email address
-  profileImage: './images/profile-placeholder.svg', // Replace with your actual photograph (not yet provided)
+  profileImage: './images/profile-photo.png', // Your actual profile photograph
 }
 
 export const NAV_LINKS = [
