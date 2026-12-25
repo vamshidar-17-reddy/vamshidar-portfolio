@@ -2,7 +2,7 @@
 node_modules/
 
 # Build output
-dist/
+# dist/  <- committed for GitHub Pages deployment
 
 # Environment files
 .env
