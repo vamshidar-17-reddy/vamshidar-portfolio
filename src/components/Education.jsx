@@ -6,6 +6,11 @@ export default function Education() {
   return (
     <section id="education" className="section education-section">
       <div className="container">
+        <Reveal as="div" className="section-head">
+          <span className="section-kicker">Education</span>
+          <h2 className="section-title">My Academic Journey</h2>
+        </Reveal>
+
         <ol className="timeline">
           {EDUCATION.map((entry, index) => (
             <Reveal

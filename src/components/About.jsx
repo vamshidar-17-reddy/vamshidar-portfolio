@@ -26,6 +26,11 @@ export default function About() {
   return (
     <section id="about" className="section about-section">
       <div className="container">
+        <Reveal as="div" className="section-head">
+          <span className="section-kicker">About Me</span>
+          <h2 className="section-title">About Me</h2>
+        </Reveal>
+
         <div className="about-layout">
           <Reveal as="div" className="about-copy glass-card" delay={80}>
             <p>

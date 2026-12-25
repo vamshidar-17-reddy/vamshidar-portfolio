@@ -42,6 +42,11 @@ export default function Hobbies() {
   return (
     <section id="hobbies" className="section hobbies-section">
       <div className="container">
+        <Reveal as="div" className="section-head">
+          <span className="section-kicker">Hobbies &amp; Interests</span>
+          <h2 className="section-title">Hobbies &amp; Interests</h2>
+        </Reveal>
+
         <div className="hobbies-grid">
           {HOBBIES.map((hobby, index) => (
             <Reveal

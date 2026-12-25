@@ -6,6 +6,11 @@ export default function Projects() {
   return (
     <section id="projects" className="section projects-section">
       <div className="container">
+        <Reveal as="div" className="section-head">
+          <span className="section-kicker">Major Projects</span>
+          <h2 className="section-title">Major Projects</h2>
+        </Reveal>
+
         <div className="projects-grid">
           {PROJECTS.map((project, index) => (
             <Reveal as="article" className="project-card glass-card" delay={index * 120} key={project.name}>
